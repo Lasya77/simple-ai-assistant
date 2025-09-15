@@ -2,7 +2,7 @@
 
 # James A.I – Personal Voice Assistant
 
-Jarvis A.I is a Python-based personal assistant that interacts with the user via voice commands. It can open websites, tell the time, read emails from Gmail, and chat using OpenAI’s GPT model. The assistant supports speech recognition and text-to-speech for a fully interactive experience.
+James A.I is a Python-based personal assistant that interacts with the user via voice commands. It can open websites, tell the time, read emails from Gmail, and chat using OpenAI’s GPT model. The assistant supports speech recognition and text-to-speech for a fully interactive experience.
 
 ---
 
